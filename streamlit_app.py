@@ -15,7 +15,7 @@ RED = "#F2F7FC"
 
 st.markdown(f"""
 <style>
-:root {{ --navy:{NAVY}; --blue:{BLUE}; --gold:{GOLD}; }}
+:root {{ --navy:{NAVY}; --blue:{BLUE}; --gold:{RED}; }}
 .block-container {{padding-top:1.2rem; padding-bottom:2rem;}}
 [data-testid="stSidebar"] {{background:linear-gradient(180deg,#09264e 0%,#123d70 100%);}}
 [data-testid="stSidebar"] * {{color:white !important;}}
