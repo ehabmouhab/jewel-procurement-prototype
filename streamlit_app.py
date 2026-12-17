@@ -11,7 +11,7 @@ st.set_page_config(page_title="Jewel | Perishable Procurement Model", page_icon=
 NAVY = "#0B2D5C"
 BLUE = "#1677B8"
 GOLD = "#D9A521"
-PALE = "#F2F7FC"
+RED = "#F2F7FC"
 
 st.markdown(f"""
 <style>
