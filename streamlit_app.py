@@ -58,7 +58,11 @@ def demo_history():
             rows.append([d,item,max(0,round(base*weekly*event*noise,1))])
     return pd.DataFrame(rows,columns=["date","item","demand"])
 
-st.sidebar.markdown("# 💎 JEWEL")
+logo_path = Path(__file__).with_name("jewel_hotels_resorts.png")
+if logo_path.exists():
+    st.sidebar.image(str(logo_path), width=180)
+else:
+    st.sidebar.markdown("# 💎 JEWEL")
 st.sidebar.caption("Sport City & Aqua | New Cairo")
 st.sidebar.markdown("---")
 page = st.sidebar.radio("Navigation", ["Home Dashboard","Demand Forecasting","Inventory Optimization","Procurement Plan","Inventory & Stock","Reports & KPIs","Data Management"])
