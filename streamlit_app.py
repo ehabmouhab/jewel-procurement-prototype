@@ -8,7 +8,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Jewel | Perishable Procurement Model", page_icon="💎", layout="wide")
 
-RED = "#0B2D5C"
+NAVY = "#0B2D5C"
 BLUE = "#1677B8"
 GOLD = "#D9A521"
 RED = "#F2F7FC"
